@@ -1,24 +1,24 @@
-&#x20;
-
 # Hi there, I'm Tayyab! 👋
 
-### Telecommunication Engineering Student | Embedded Systems | Cybersecurity | UAVs & Space Technology
+### Engineering Student | Embedded Systems | Cybersecurity | UAVs & Space Technology
 
 **Building intelligent systems at the intersection of hardware, software, and communication technologies.**
 
-<img src="[https://komarev.com/ghpvc/?username=itstayyabniazi&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=itstayyabniazi\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-&#x20; 
-<img src="[https://img.shields.io/github/followers/itstayyabniazi?label=Followers&style=flat&color=blue](https://img.shields.io/github/followers/itstayyabniazi?label=Followers\&style=flat\&color=blue)" alt="GitHub Followers" />
+<p>
+  <img src="https://komarev.com/ghpvc/?username=itstayyabniazi&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/itstayyabniazi?label=Followers&style=flat&color=blue" alt="GitHub Followers" />
+</p>
+
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Telecommunication Engineering undergraduate at NUST, Pakistan**, passionate about exploring and developing technology-driven solutions.
+I'm an **Electrical Engineer, in Pakistan**, passionate about exploring and developing technology-driven solutions.
 
 My interests span embedded systems, wireless communications, cybersecurity, autonomous systems, and aerospace technology. I enjoy combining theoretical engineering concepts with practical implementation through hands-on projects and experimentation.
 
-- 🎓 Currently pursuing **Telecommunication Engineering at NUST**.
+- 🎓 Currently pursuing **Telecommunication Engineering**.
 - 🛰️ Working on **PK-Trailblazer**, an APSCO student CubeSat project focused on glacier monitoring.
 - 📡 Leading communications subsystem development, exploring UHF and S-band communication architectures.
 - 🔐 Building practical cybersecurity skills through structured learning, security labs, and hands-on experimentation.
@@ -140,31 +140,34 @@ I also explores Wi-Fi-based human activity sensing using commodity wireless sign
 
 ### Programming Languages
 
-<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
-<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge\&logo=kotlin\&logoColor=white)" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,kotlin" />
+</p>
 
 ### Embedded Systems & Hardware
 
-<img src="[https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge\&logo=espressif\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white](https://img.shields.io/badge/STM32-03234B?style=for-the-badge\&logo=stmicroelectronics\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/FreeRTOS-0082C9?style=for-the-badge&logo=freertos&logoColor=white](https://img.shields.io/badge/FreeRTOS-0082C9?style=for-the-badge\&logo=freertos\&logoColor=white)" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
+  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" />
+  <img src="https://img.shields.io/badge/FreeRTOS-0082C9?style=for-the-badge&logo=freertos&logoColor=white" />
+</p>
 
 ### Cybersecurity & Networking
 
-<img src="[https://img.shields.io/badge/Parrot_OS-15E0ED?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Parrot_OS-15E0ED?style=for-the-badge\&logo=linux\&logoColor=black)" /> <img src="[https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge\&logo=kalilinux\&logoColor=white)" /> <img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)" /> <img src="[https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge\&logo=burpsuite\&logoColor=white)" /> <img src="[https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/Nmap-214478?style=for-the-badge\&logo=linux\&logoColor=white)" /> 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,kali,bash" />
+  <img src="https://img.shields.io/badge/Parrot_OS-15E0ED?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=linux&logoColor=white" />
+</p>
 
 ### Development & Engineering Tools
 
-<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" />
-<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white](https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge\&logo=ros\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,ros,figma,html,css,js" />
+</p>
 
 
 ---
@@ -181,17 +184,16 @@ I also explores Wi-Fi-based human activity sensing using commodity wireless sign
 
 ---
 
+
 ## 📊 GitHub Statistics
 
+<div align="center">
 
-<img height="180" src="[https://github-readme-stats.vercel.app/api?username=itstayyabniazi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=itstayyabniazi\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />
+### 🔥 Contribution Streak
 
-<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=itstayyabniazi&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=itstayyabniazi\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
+<img width="70%" src="https://streak-stats.demolab.com?user=itstayyabniazi&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-<br/>
-
-<img src="[https://streak-stats.demolab.com?user=itstayyabniazi&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=itstayyabniazi\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
-
+</div>
 
 ---
 
