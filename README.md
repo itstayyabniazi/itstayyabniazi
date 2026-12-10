@@ -89,51 +89,6 @@ A structured four-month cybersecurity learning journey.
 
 [View Repository →](https://github.com/itstayyabniazi/Cyber-Security-4M-Challenge)
 
-### 🤖 Reinforcement Learning – Multi-Rotor Landing
-
-Exploring reinforcement-learning-based autonomous landing of multi-rotor UAVs on moving platforms.
-
-- Reinforcement learning
-- Autonomous control
-- UAV landing
-- Robotics
-
-**Tech:** Python
-
-[View Repository →](https://github.com/itstayyabniazi/rl_multi_rotor_landing)
-
----
-
-## 🛰️ Engineering & Research
-
-### PK-Trailblazer | Student CubeSat Project
-
-Working as the **Communications Subsystem Lead** in an APSCO-organized and funded university CubeSat competition.
-
-The project focuses on developing a 3U CubeSat for glacier monitoring in northern Pakistan.
-
-**My areas of work include:**
-
-- UHF and S-band communication architecture.
-- Communication subsystem integration.
-- Uplink and downlink design.
-- RF link-budget analysis.
-- Ground station communication.
-- Communication protocols and data transmission.
-
-### AI-Based Portable Human Activity Sensing System
-
-I also explores Wi-Fi-based human activity sensing using commodity wireless signals.
-
-**Technologies and platforms:**
-
-- Raspberry Pi
-- ESP32-S3
-- RuView / WiFi-DensePose
-- Linux
-- Docker
-- Python
-
 ---
 
 ## 🛠️ Languages & Technologies
